@@ -1,0 +1,9 @@
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+torch>=2.2.0
+numpy>=1.26
+pandas>=2.0
+streamlit>=1.36
+onnx>=1.16
+onnxruntime>=1.18        # use onnxruntime-gpu for CUDA
+pytest>=8.0
